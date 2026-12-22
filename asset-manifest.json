@@ -1,8 +1,9 @@
 {
   "files": {
     "main.css": "/home/static/css/main.c2e9b4ed.css",
-    "main.js": "/home/static/js/main.ce69771e.js",
+    "main.js": "/home/static/js/main.63757844.js",
     "static/media/clouds.png": "/home/static/media/clouds.315eea6fd2daff1c4837.png",
+    "static/media/thesis.png": "/home/static/media/thesis.67f63d766f88a36f0230.png",
     "static/media/profilePic.png": "/home/static/media/profilePic.7ab813655e7859076360.png",
     "static/media/lakers.png": "/home/static/media/lakers.413ab4144247ddcc5a11.png",
     "static/media/LC.png": "/home/static/media/LC.98390aee7968cb59d43d.png",
@@ -13,7 +14,7 @@
     "static/media/agile.png": "/home/static/media/agile.5a64af900f2cea160318.png",
     "static/media/lead.png": "/home/static/media/lead.2f8128602cf6591479a6.png",
     "static/media/seagate.png": "/home/static/media/seagate.36e1e4beee63c1daf98a.png",
-    "static/media/resume.pdf": "/home/static/media/resume.c30ae7552303c760aafb.pdf",
+    "static/media/resume.pdf": "/home/static/media/resume.ecc586a15c763a746827.pdf",
     "static/media/matlab.png": "/home/static/media/matlab.d17065156cb62e95dc5d.png",
     "static/media/graph.jpeg": "/home/static/media/graph.b09fb0e7aec47afa96ba.jpeg",
     "static/media/chess.jpeg": "/home/static/media/chess.47a2255706437e43d55b.jpeg",
@@ -49,10 +50,10 @@
     "static/media/deloitte.png": "/home/static/media/deloitte.293bd645d4f091254708.png",
     "index.html": "/home/index.html",
     "main.c2e9b4ed.css.map": "/home/static/css/main.c2e9b4ed.css.map",
-    "main.ce69771e.js.map": "/home/static/js/main.ce69771e.js.map"
+    "main.63757844.js.map": "/home/static/js/main.63757844.js.map"
   },
   "entrypoints": [
     "static/css/main.c2e9b4ed.css",
-    "static/js/main.ce69771e.js"
+    "static/js/main.63757844.js"
   ]
 }
